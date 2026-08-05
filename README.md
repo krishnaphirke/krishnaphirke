@@ -9,7 +9,7 @@ First-year Computer Engineering student at Thadomal Shahani Engineering College 
 ## 🚧 Currently
 
 - 🔨 Building **Grindstone**, a full-stack CP progress tracker with a GitHub-style heatmap, spaced-repetition revision queue, and contest log
-- 📈 Solving DSA daily and pushing toward Codeforces Pupil
+- 📈 Solving DSA daily and pushing toward Codeforces Specialist
 - 🌱 Deepening backend fundamentals — security, auth, and containerization
 - 💼 Open to backend and full-stack internships
 
