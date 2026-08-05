@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&duration=3000&pause=1000&color=2F81F7&center=true&width=780&height=45&lines=Computer+Engineering+Student,+TSEC+Mumbai;Backend+Developer,+Competitive+Programmer;Building+Grindstone,+a+CP+Progress+Tracker;Open+to+Backend+and+Full-Stack+Internships" alt="Typing SVG" />
 </p>
 
-First-year Computer Engineering student at Thadomal Shahani Engineering College (TSEC), Mumbai, pursuing a Minor in AI & Data Science through IIT Mandi (CCE) and Masai School. Focused on backend engineering, full-stack development, and competitive programming, with projects spanning machine learning and NLP.
+Second-year Computer Engineering student at Thadomal Shahani Engineering College (TSEC), Mumbai, with a Minor in AI & Data Science through IIT Mandi and Masai School. Focused on backend engineering, full-stack development, and competitive programming, with projects spanning machine learning and NLP.
 
 ## 🚧 Currently
 
